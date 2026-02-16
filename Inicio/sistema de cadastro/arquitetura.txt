@@ -1,0 +1,18 @@
+cadastro_cli/
+│
+├── main.py
+├── menu.py
+├── cadastro.py
+├── storage.py
+└── utils.py
+
+
+
+
+ID único
+Nome
+Idade
+CPF
+Email
+Telefone
+Data de cadastro
