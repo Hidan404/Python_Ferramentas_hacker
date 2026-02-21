@@ -1,0 +1,54 @@
+[
+    {
+        "port": 80,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:20 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d16571dae7b8c5e-CNF"
+    },
+    {
+        "port": 443,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:20 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 2052,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d16571e7e53ad79-GRU"
+    },
+    {
+        "port": 2053,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 2082,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d16571f4d7f5a35-GRU"
+    },
+    {
+        "port": 2083,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 2086,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d1657201e525a35-GRU"
+    },
+    {
+        "port": 2087,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 2095,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d165720e8a55a2a-GRU"
+    },
+    {
+        "port": 2096,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 8080,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d165721bb8986a0-GRU"
+    },
+    {
+        "port": 8443,
+        "banner": "HTTP/1.1 400 Bad Request\r\nServer: cloudflare\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Type: text/html\r\nContent-Length: 253\r\nConnection: close\r\nCF-RAY: -"
+    },
+    {
+        "port": 8880,
+        "banner": "HTTP/1.1 400 Bad Request\r\nDate: Sat, 21 Feb 2026 12:45:21 GMT\r\nContent-Length: 68\r\nConnection: close\r\nCache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\r\nReferrer-Policy: same-origin\r\nExpires: Thu, 01 Jan 1970 00:00:01 GMT\r\nProxy-Status: Cloudflare-Proxy;error=http_request_error\r\nCF-RAY: 9d1657228d73bc64-GRU"
+    }
+]
