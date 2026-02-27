@@ -49,13 +49,11 @@ class CadastarUsuario():
             usuarios = Usuario(self.proximo_id, nome, idade,cpf, telefone, data_cadastro)   
             self.usuarios[self.proximo_id] = usuarios
 
-            self.proximo_id+= 1
+            if self.usuarios 
 
-            print(self.usuarios)
-            for id_usuario, obj_usuario in self.usuarios.items():
-                print(f"ID: {id_usuario} | Dados: {obj_usuario}")
-
-
+            #print(self.usuarios)
+            #for id_usuario, obj_usuario in self.usuarios.items():
+            #    print(f"ID: {id_usuario} | Dados: {obj_usuario}")
 
             return self.usuarios
 

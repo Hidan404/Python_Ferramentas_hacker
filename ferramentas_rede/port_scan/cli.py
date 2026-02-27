@@ -8,7 +8,7 @@ def caminho_arquivo(nome_arquivo):
     return Path(__file__).parent.resolve() / nome_arquivo
 
 def main():
-    caminho = caminho_arquivo()
+    
     parser = argparse.ArgumentParser(description="PyPortScanner - Advanced Port Scanner")
     parser.add_argument("--host", required=True, help="Target host")
     parser.add_argument("--ports", required=True, help="Port range (ex: 1-1000)")
@@ -35,8 +35,9 @@ def main():
         if banner:
             print(f"    ↳ {banner}")
 
+    caminho = caminho_arquivo(args.output)
     if args.output:
-        with open(args.output, "w") as f:
+        with open(caminho, "w") as f:
             json.dump(results, f, indent=4)
 
 if __name__ == "__main__":

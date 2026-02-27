@@ -1,10 +1,18 @@
-{
-    "1": {
+[
+    {
         "id": 1,
-        "nome": "Ronald",
-        "idade": 1,
+        "nome": "Sabrina",
+        "idade": 21,
         "cpf": "1",
         "telefone": "1",
-        "data_cadastro": "12/02/2026 22:08"
+        "data_cadastro": "26/02/2026 22:43"
+    },
+    {
+        "id": 1,
+        "nome": "Ronald",
+        "idade": 2,
+        "cpf": "2",
+        "telefone": "2",
+        "data_cadastro": "26/02/2026 22:43"
     }
-}
+]
